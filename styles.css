@@ -3,6 +3,9 @@
 
 :root {
     --laranja-claro: #FF862A;
+    --alto-constrate-fundo:#000000;
+    --alto-contraste-tecto:#ffffff;
+    --alto-contraste-link:#ffd700;
 }
 
 body {
@@ -165,3 +168,37 @@ h2 {
     display: none;
 }
 
+
+.alto-contraste{
+    background-color: var(--alto-constrate-fundo);
+    color: var(--alto-constrate-texto);
+}
+.alto-contraste header
+.alto-contraste footer
+.alto-contraste .formulario{
+    background-color: var(--alto-constrate-fundo);
+    color: var(--alto-constrate-texto);
+}
+
+.alto-contraste .nav-link{
+    color: var(--alto-contraste-link);
+}
+
+.alto-contraste .botao-inicio
+.alto-contraste .formulario button,
+.alto-contraste .btn-primary{
+   background-color: var(--alto-contraste-link); 
+   color:var(--alto-constrate-fundo);
+}
+
+.alto-contraste #tropicalia{
+    background-color: none;
+}
+
+.alto-contraste #galeria{
+    background-color: var(--alto-constrate-fundo);
+}
+
+.alto-contraste .fundo-galeria{
+    background-color: none;
+}
